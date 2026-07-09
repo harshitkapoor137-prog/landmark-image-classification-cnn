@@ -28,6 +28,20 @@ This project demonstrates the process of loading image datasets, preprocessing d
 
 ---
 
+## 📂 Project Structure
+
+```
+landmark-image-classification-cnn/
+│
+├── landmarks/
+├── Project3-LandmarkDetection-ImageClassification.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+---
+
 ## 🧠 CNN Architecture
 
 - Conv2D (32 Filters)
